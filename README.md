@@ -1,2 +1,5 @@
 # Zava-logistics
-[FlowLens Demo] Shipping and logistics optimization — Team: Logistics, Group: Supply Chain
+
+Shipping and logistics optimization
+
+Update 1 by James Chen
